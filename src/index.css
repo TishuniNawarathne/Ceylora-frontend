@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Ceylora Design System Tokens */
+@theme {
+  --color-deep-navy: #102A43;
+  --color-dark-navy: #071D2B;
+  --color-soft-cream: #F8F6F0;
+  --color-elegant-gold: #C9A45C;
+  --color-elegant-gold-dark: #B08B42;
+  --color-tropical-green: #557C55;
+  --color-tropical-green-dark: #436443;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Caveat", cursive;
+}
+
+/* Global Base Rules */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--color-soft-cream);
+    color: var(--color-deep-navy);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle custom scrollbar for horizontal filter bars on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
