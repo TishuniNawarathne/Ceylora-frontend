@@ -70,28 +70,28 @@ export default function Blog() {
       </section>
 
       {/* 2. FEATURED LEAD ARTICLE */}
-      <section className="bg-soft-cream pt-14 pb-8">
+      <section className="bg-soft-cream pt-12 pb-6">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <article className="rounded-3xl overflow-hidden bg-white border border-deep-navy/8 shadow-md grid grid-cols-1 lg:grid-cols-12">
-            <div className="lg:col-span-6 aspect-[16/10] lg:aspect-auto bg-dark-navy overflow-hidden">
+          <article className="rounded-3xl overflow-hidden bg-white border border-deep-navy/8 shadow-md grid grid-cols-1 lg:grid-cols-12 items-stretch">
+            <div className="lg:col-span-5 h-72 sm:h-80 lg:h-[430px] bg-dark-navy overflow-hidden">
               <img
                 src={featuredPost.image}
                 alt={featuredPost.title}
-                className="h-full w-full object-cover"
+                className="h-full w-full object-cover object-center"
               />
             </div>
-            <div className="lg:col-span-6 p-6 sm:p-8 lg:p-10 flex flex-col justify-center">
-              <span className="inline-block self-start rounded-full bg-tropical-green/10 text-tropical-green px-3.5 py-1 text-xs font-bold uppercase tracking-wider mb-3">
+            <div className="lg:col-span-7 p-6 sm:p-8 lg:p-9 flex flex-col justify-center">
+              <span className="inline-block self-start rounded-full bg-tropical-green/10 text-tropical-green px-3 py-1 text-[11px] font-bold uppercase tracking-wider mb-3">
                 Featured Story • {featuredPost.category}
               </span>
-              <h2 className="font-serif text-2xl sm:text-3xl lg:text-4xl font-semibold text-deep-navy leading-tight">
+              <h2 className="font-serif text-xl sm:text-2xl lg:text-3xl font-semibold text-deep-navy leading-snug">
                 {featuredPost.title}
               </h2>
-              <p className="mt-3.5 text-sm sm:text-base text-deep-navy/75 leading-relaxed">
+              <p className="mt-3 text-sm text-deep-navy/75 leading-relaxed max-w-xl">
                 {featuredPost.excerpt}
               </p>
 
-              <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-deep-navy/60">
+              <div className="mt-4 flex flex-wrap items-center gap-4 text-xs text-deep-navy/60">
                 <span className="inline-flex items-center gap-1.5">
                   <User className="w-3.5 h-3.5 text-elegant-gold-dark" />
                   {featuredPost.author}
@@ -106,10 +106,10 @@ export default function Blog() {
                 </span>
               </div>
 
-              <div className="mt-7">
+              <div className="mt-6">
                 <Button
                   variant="navy"
-                  size="md"
+                  size="sm"
                   onClick={() => setActivePost(featuredPost)}
                 >
                   Read Full Article

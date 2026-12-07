@@ -131,7 +131,7 @@ export default function Navbar() {
 
           {/* Desktop CTA Button */}
           <div className="hidden lg:flex items-center shrink-0">
-            <Button to="/contact" variant="white" size="sm">
+            <Button to="/contact" variant="outlineLight" size="sm">
               Plan Your Trip
               <ArrowRight className="w-3.5 h-3.5" />
             </Button>
