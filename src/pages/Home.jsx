@@ -74,9 +74,8 @@ export default function Home() {
         {HERO_SLIDES.map((slide, idx) => (
           <div
             key={slide.id}
-            className={`absolute inset-0 transition-opacity duration-1000 ${
-              idx === activeSlide ? 'opacity-100' : 'opacity-0 pointer-events-none'
-            }`}
+            className={`absolute inset-0 transition-opacity duration-1000 ${idx === activeSlide ? 'opacity-100' : 'opacity-0 pointer-events-none'
+              }`}
           >
             <img
               src={slide.image}
@@ -109,12 +108,22 @@ export default function Home() {
                 {currentSlide.subtitle}
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3.5">
-                <Button to="/destinations" variant="primary" size="lg">
+              <div className="mt-7 sm:mt-8 flex flex-wrap items-center gap-2.5 sm:gap-3.5">
+                <Button
+                  to="/destinations"
+                  variant="primary"
+                  size="lg"
+                  className="!px-4 !py-2.5 !text-xs !gap-1.5 sm:!px-7 sm:!py-3.5 sm:!text-base sm:!gap-2.5"
+                >
                   Discover More
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 </Button>
-                <Button to="/packages" variant="outlineLight" size="lg">
+                <Button
+                  to="/packages"
+                  variant="outlineLight"
+                  size="lg"
+                  className="!px-4 !py-2.5 !text-xs !gap-1.5 sm:!px-7 sm:!py-3.5 sm:!text-base sm:!gap-2.5"
+                >
                   Explore Tour Packages
                 </Button>
               </div>
@@ -166,23 +175,28 @@ export default function Home() {
       </section>
 
       {/* FLOATING QUICK-SEARCH BAR */}
-      <div className="relative z-20 -mt-10 max-w-4xl mx-auto px-4 sm:px-6">
+      <div className="relative z-20 -mt-8 sm:-mt-10 max-w-4xl mx-auto px-4 sm:px-6">
         <form
           onSubmit={handleQuickSearch}
-          className="rounded-2xl sm:rounded-full bg-white shadow-xl border border-deep-navy/10 p-2.5 sm:p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5"
+          className="rounded-2xl sm:rounded-full bg-white shadow-xl border border-deep-navy/10 p-2 sm:p-3 flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-2.5"
         >
-          <div className="flex-1 flex items-center gap-3 px-4 py-2">
-            <Search className="w-5 h-5 text-tropical-green shrink-0" />
+          <div className="flex-1 flex items-center gap-2 sm:gap-3 px-3 py-1.5 sm:px-4 sm:py-2">
+            <Search className="w-4 h-4 sm:w-5 sm:h-5 text-tropical-green shrink-0" />
             <input
               type="text"
               value={quickSearch}
               onChange={(e) => setQuickSearch(e.target.value)}
               placeholder="Where in Sri Lanka do you dream of going? (e.g., Sigiriya, Ella, Mirissa)"
               aria-label="Search Sri Lankan destinations"
-              className="w-full text-sm text-deep-navy placeholder:text-deep-navy/45 focus:outline-none bg-transparent"
+              className="w-full text-xs sm:text-sm text-deep-navy placeholder:text-deep-navy/45 focus:outline-none bg-transparent"
             />
           </div>
-          <Button type="submit" variant="navy" size="md" className="sm:px-8 shrink-0">
+          <Button
+            type="submit"
+            variant="navy"
+            size="md"
+            className="!px-5 !py-2 !text-xs sm:!px-8 sm:!py-3 sm:!text-sm shrink-0"
+          >
             Search Places
           </Button>
         </form>

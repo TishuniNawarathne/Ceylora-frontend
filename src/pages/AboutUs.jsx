@@ -41,8 +41,8 @@ export default function AboutUs() {
       {/* 1. EDITORIAL PAGE HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/6.jpg"
-          alt="Misty Sri Lankan Tea Highlands"
+          src="/18.jpg"
+          alt="Twilight Palms at Coconut Tree Hill, Mirissa"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
@@ -67,24 +67,24 @@ export default function AboutUs() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             {/* Overlapping Editorial Photos */}
             <div className="lg:col-span-6 relative">
-              <div className="grid grid-cols-12 gap-4 items-end">
-                <div className="col-span-7 rounded-3xl overflow-hidden shadow-xl aspect-[3/4]">
+              <div className="grid grid-cols-2 sm:grid-cols-12 gap-3 sm:gap-4 sm:items-end">
+                <div className="col-span-1 sm:col-span-7 rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/5] sm:aspect-[3/4]">
                   <img
                     src="/2.jpg"
                     alt="Sigiriya Ancient Fortress"
                     className="h-full w-full object-cover"
                   />
                 </div>
-                <div className="col-span-5 space-y-4">
-                  <div className="rounded-2xl bg-soft-cream border border-deep-navy/8 p-5">
-                    <p className="font-serif text-3xl font-bold text-tropical-green">
+                <div className="contents sm:block sm:col-span-5 sm:space-y-4">
+                  <div className="col-span-2 order-3 sm:order-none rounded-2xl bg-soft-cream border border-deep-navy/8 px-4 py-3.5 sm:p-5 flex items-center gap-3.5 sm:block">
+                    <p className="font-serif text-2xl sm:text-3xl font-bold text-tropical-green leading-none shrink-0">
                       100%
                     </p>
-                    <p className="text-xs font-semibold text-deep-navy mt-1">
+                    <p className="text-xs font-semibold text-deep-navy sm:mt-1 leading-snug">
                       Sri Lankan Owned &amp; Locally Guided
                     </p>
                   </div>
-                  <div className="rounded-3xl overflow-hidden shadow-xl aspect-[4/5]">
+                  <div className="col-span-1 order-2 sm:order-none rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl aspect-[4/5]">
                     <img
                       src="/4.jpg"
                       alt="Temple of the Sacred Tooth Relic Kandy"
@@ -120,12 +120,22 @@ export default function AboutUs() {
                 </footer>
               </blockquote>
 
-              <div className="mt-8 flex flex-wrap gap-3.5">
-                <Button to="/packages" variant="navy" size="md">
+              <div className="mt-7 sm:mt-8 flex flex-wrap gap-2.5 sm:gap-3.5">
+                <Button
+                  to="/packages"
+                  variant="navy"
+                  size="md"
+                  className="!px-4 !py-2 !text-xs !gap-1.5 sm:!px-6 sm:!py-3 sm:!text-sm sm:!gap-2"
+                >
                   Explore Curated Tours
-                  <ArrowRight className="w-4 h-4" />
+                  <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                 </Button>
-                <Button to="/contact" variant="outline" size="md">
+                <Button
+                  to="/contact"
+                  variant="outline"
+                  size="md"
+                  className="!px-4 !py-2 !text-xs sm:!px-6 sm:!py-3 sm:!text-sm"
+                >
                   Meet Our Concierge
                 </Button>
               </div>
@@ -333,9 +343,14 @@ export default function AboutUs() {
           </div>
 
           <div className="mt-16 text-center">
-            <Button to="/contact" variant="navy" size="lg">
+            <Button
+              to="/contact"
+              variant="navy"
+              size="lg"
+              className="!px-5 !py-2.5 !text-xs !gap-1.5 sm:!px-7 sm:!py-3.5 sm:!text-base sm:!gap-2.5"
+            >
               Plan Your Journey With Our Team
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </Button>
           </div>
         </div>

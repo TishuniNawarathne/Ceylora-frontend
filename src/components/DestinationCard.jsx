@@ -58,6 +58,11 @@ export default function DestinationCard({
           src={destination.image}
           alt={destination.name}
           loading="lazy"
+          style={
+            destination.imagePosition
+              ? { objectPosition: destination.imagePosition }
+              : undefined
+          }
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-dark-navy/50 via-transparent to-transparent" />

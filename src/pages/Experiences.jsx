@@ -10,8 +10,8 @@ export default function Experiences() {
       {/* 1. EXPERIENCES HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/7.jpg"
-          alt="Emerald Sri Lankan Tea Hills"
+          src="/17.jpg"
+          alt="Sri Lankan Stilt Fishermen at Sunset"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
@@ -134,9 +134,14 @@ export default function Experiences() {
             dark
           />
           <div className="mt-8">
-            <Button to="/contact" variant="primary" size="lg">
+            <Button
+              to="/contact"
+              variant="primary"
+              size="lg"
+              className="!px-5 !py-2.5 !text-xs !gap-1.5 sm:!px-7 sm:!py-3.5 sm:!text-base sm:!gap-2.5"
+            >
               Speak With Our Experience Curators
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </Button>
           </div>
         </div>

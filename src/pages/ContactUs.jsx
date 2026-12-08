@@ -109,8 +109,8 @@ export default function ContactUs() {
       {/* 1. CONCIERGE PAGE HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/10.jpg"
-          alt="Mirissa Turquoise Coastline"
+          src="/21.jpg"
+          alt="Golden Hour Sri Lanka Highland Viaduct and Rock Citadel Panorama"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
@@ -416,9 +416,14 @@ export default function ContactUs() {
                   </div>
 
                   <div className="pt-2">
-                    <Button type="submit" variant="primary" size="lg" className="w-full sm:w-auto">
+                    <Button
+                      type="submit"
+                      variant="primary"
+                      size="lg"
+                      className="w-full sm:w-auto !px-5 !py-2.5 !text-xs !gap-1.5 sm:!px-7 sm:!py-3.5 sm:!text-base sm:!gap-2.5"
+                    >
                       Send Trip Inquiry
-                      <Send className="w-4 h-4" />
+                      <Send className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
                     </Button>
                   </div>
                 </form>

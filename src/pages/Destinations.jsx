@@ -194,6 +194,11 @@ export default function Destinations() {
               <img
                 src={activeDestination.image}
                 alt={activeDestination.name}
+                style={
+                  activeDestination.imagePosition
+                    ? { objectPosition: activeDestination.imagePosition }
+                    : undefined
+                }
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-navy/80 via-transparent to-transparent" />

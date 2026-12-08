@@ -42,8 +42,8 @@ export default function Gallery() {
       {/* 1. GALLERY HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/9.jpg"
-          alt="Coconut Tree Hill Mirissa"
+          src="/ambuluwawa.jpg"
+          alt="Ambuluwawa Biodiversity Peak Panorama"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />

@@ -46,8 +46,8 @@ export default function Blog() {
       {/* 1. BLOG HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/1.jpg"
-          alt="Nine Arch Bridge Travel Journal"
+          src="/13.jpg"
+          alt="Scenic Highland Train Journey Through Sri Lanka"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
