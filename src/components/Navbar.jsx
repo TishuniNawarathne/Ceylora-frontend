@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
 import { Menu, X, ArrowRight, Phone, MapPin } from 'lucide-react';
 import Button from './Button';
+import Logo from './Logo';
 
 // Primary navigation links covering all 9 pages of the Ceylora website.
 const NAV_LINKS = [
@@ -50,52 +51,14 @@ export default function Navbar() {
     <>
       <header
         className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${isScrolled
-            ? 'bg-dark-navy/95 backdrop-blur-md shadow-lg border-b border-white/10 py-3'
-            : 'bg-gradient-to-b from-dark-navy/80 via-dark-navy/40 to-transparent py-4 sm:py-5'
+          ? 'bg-dark-navy/95 backdrop-blur-md shadow-lg border-b border-white/10 py-3'
+          : 'bg-gradient-to-b from-dark-navy/80 via-dark-navy/40 to-transparent py-4 sm:py-5'
           }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-4">
             {/* Ceylora Brand Mark */}
-            <Link
-              to="/"
-              className="flex items-center gap-2.5 group shrink-0"
-              aria-label="Ceylora Home"
-            >
-              <svg
-                width="38"
-                height="38"
-                viewBox="0 0 40 40"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                className="transition-transform duration-300 group-hover:scale-105"
-              >
-                <circle cx="29" cy="11" r="4" fill="#C9A45C" />
-                <path
-                  d="M4 26L14.5 11L22 21L26.5 15.5L36 26H4Z"
-                  fill="#C9A45C"
-                  fillOpacity="0.92"
-                />
-                <path
-                  d="M11 26L18 16L25 26H11Z"
-                  fill="#557C55"
-                />
-                <path
-                  d="M3 30C9 27.5 15 32.5 21 30C27 27.5 32 31.5 37 29.5"
-                  stroke="#FFFFFF"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                />
-              </svg>
-              <div className="leading-none">
-                <span className="block font-serif text-xl sm:text-2xl font-bold tracking-wide text-white">
-                  Ceylora
-                </span>
-                <span className="block text-[9px] uppercase tracking-[0.22em] text-elegant-gold mt-0.5">
-                  Soul of Sri Lanka
-                </span>
-              </div>
-            </Link>
+            <Logo />
 
             {/* Desktop Navigation */}
             <nav
@@ -152,8 +115,8 @@ export default function Navbar() {
       {/* Mobile Full-Screen Slide-Over Drawer (kept outside <header> so backdrop-blur never traps fixed positioning when scrolled) */}
       <div
         className={`lg:hidden fixed inset-0 z-40 pt-[64px] transition-all duration-300 ${menuOpen
-            ? 'opacity-100 pointer-events-auto'
-            : 'opacity-0 pointer-events-none'
+          ? 'opacity-100 pointer-events-auto'
+          : 'opacity-0 pointer-events-none'
           }`}
       >
         <div

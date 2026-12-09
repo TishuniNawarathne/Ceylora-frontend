@@ -109,9 +109,9 @@ export default function ContactUs() {
       {/* 1. CONCIERGE PAGE HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/21.jpg"
+          src="/hero4.jpg"
           alt="Golden Hour Sri Lanka Highland Viaduct and Rock Citadel Panorama"
-          className="absolute inset-0 h-full w-full object-cover opacity-80"
+          className="absolute inset-0 h-full w-full object-cover object-[center_65%] opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
 
@@ -238,11 +238,10 @@ export default function ContactUs() {
                         value={formData.fullName}
                         onChange={handleChange}
                         placeholder="e.g., Eleanor Vance"
-                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${
-                          errors.fullName
+                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${errors.fullName
                             ? 'border-red-500 focus:border-red-500'
                             : 'border-deep-navy/15 focus:border-elegant-gold'
-                        }`}
+                          }`}
                       />
                       {errors.fullName && (
                         <p className="mt-1.5 flex items-center gap-1 text-xs text-red-600">
@@ -267,11 +266,10 @@ export default function ContactUs() {
                         value={formData.email}
                         onChange={handleChange}
                         placeholder="you@example.com"
-                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${
-                          errors.email
+                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${errors.email
                             ? 'border-red-500 focus:border-red-500'
                             : 'border-deep-navy/15 focus:border-elegant-gold'
-                        }`}
+                          }`}
                       />
                       {errors.email && (
                         <p className="mt-1.5 flex items-center gap-1 text-xs text-red-600">
@@ -298,11 +296,10 @@ export default function ContactUs() {
                         value={formData.phone}
                         onChange={handleChange}
                         placeholder="+44 7700 900123"
-                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${
-                          errors.phone
+                        className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors ${errors.phone
                             ? 'border-red-500 focus:border-red-500'
                             : 'border-deep-navy/15 focus:border-elegant-gold'
-                        }`}
+                          }`}
                       />
                       {errors.phone && (
                         <p className="mt-1.5 flex items-center gap-1 text-xs text-red-600">
@@ -401,11 +398,10 @@ export default function ContactUs() {
                       value={formData.message}
                       onChange={handleChange}
                       placeholder="Share your dream destinations, preferred hotel style, special celebrations, or questions..."
-                      className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors resize-y ${
-                        errors.message
+                      className={`w-full rounded-xl border px-4 py-3 text-sm text-deep-navy bg-soft-cream/50 focus:bg-white focus:outline-none transition-colors resize-y ${errors.message
                           ? 'border-red-500 focus:border-red-500'
                           : 'border-deep-navy/15 focus:border-elegant-gold'
-                      }`}
+                        }`}
                     />
                     {errors.message && (
                       <p className="mt-1.5 flex items-center gap-1 text-xs text-red-600">
@@ -497,9 +493,8 @@ export default function ContactUs() {
                             {item.q}
                           </span>
                           <ChevronDown
-                            className={`w-4 h-4 text-elegant-gold-dark shrink-0 transition-transform duration-200 ${
-                              isOpen ? 'rotate-180' : ''
-                            }`}
+                            className={`w-4 h-4 text-elegant-gold-dark shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''
+                              }`}
                           />
                         </button>
                         {isOpen && (

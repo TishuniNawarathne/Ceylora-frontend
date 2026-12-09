@@ -11,6 +11,7 @@ import {
   Play,
   Globe,
 } from 'lucide-react';
+import Logo from './Logo';
 
 // Reusable Footer with newsletter subscription validation and site-wide navigation links.
 export default function Footer() {
@@ -96,36 +97,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand Column */}
           <div>
-            <Link to="/" className="inline-flex items-center gap-2.5">
-              <svg
-                width="34"
-                height="34"
-                viewBox="0 0 40 40"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <circle cx="29" cy="11" r="4" fill="#C9A45C" />
-                <path
-                  d="M4 26L14.5 11L22 21L26.5 15.5L36 26H4Z"
-                  fill="#C9A45C"
-                />
-                <path d="M11 26L18 16L25 26H11Z" fill="#557C55" />
-                <path
-                  d="M3 30C9 27.5 15 32.5 21 30C27 27.5 32 31.5 37 29.5"
-                  stroke="#FFFFFF"
-                  strokeWidth="2.2"
-                  strokeLinecap="round"
-                />
-              </svg>
-              <div>
-                <span className="block font-serif text-xl font-bold text-white">
-                  Ceylora
-                </span>
-                <span className="block text-[9px] uppercase tracking-[0.22em] text-elegant-gold">
-                  Soul of Sri Lanka
-                </span>
-              </div>
-            </Link>
+            <Logo
+              className="inline-flex items-center gap-2.5 group"
+              imgClassName="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              titleClassName="block font-serif text-xl font-bold text-white"
+              subtitleClassName="block text-[9px] uppercase tracking-[0.22em] text-elegant-gold"
+            />
 
             <p className="mt-4 text-sm text-white/70 leading-relaxed">
               Crafting unforgettable, sustainable luxury journeys across Sri Lanka’s ancient kingdoms, misty tea highlands, wild national parks, and golden coastlines.

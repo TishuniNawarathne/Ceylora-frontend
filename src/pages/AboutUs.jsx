@@ -41,7 +41,7 @@ export default function AboutUs() {
       {/* 1. EDITORIAL PAGE HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/18.jpg"
+          src="/hero1.jpg"
           alt="Twilight Palms at Coconut Tree Hill, Mirissa"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />

@@ -42,7 +42,7 @@ export default function Gallery() {
       {/* 1. GALLERY HERO */}
       <section className="relative bg-dark-navy pt-32 pb-20 sm:pt-36 sm:pb-24">
         <img
-          src="/ambuluwawa.jpg"
+          src="/hero5.jpg"
           alt="Ambuluwawa Biodiversity Peak Panorama"
           className="absolute inset-0 h-full w-full object-cover opacity-80"
         />

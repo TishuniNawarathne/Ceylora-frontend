@@ -1142,6 +1142,7 @@ export const BLOG_POSTS = [
     readTime: '6 min read',
     author: 'Dinesh Jayawardena',
     image: '/49.jpg',
+    imagePosition: 'object-[center_72%]',
     excerpt:
       'Where and when to witness Sri Lanka’s largest wild Asian elephant herds peacefully grazing along ancient dry-zone reservoirs and jungle rivers.',
     content: [
@@ -1157,7 +1158,7 @@ export const BLOG_POSTS = [
     date: 'June 15, 2026',
     readTime: '5 min read',
     author: 'Kavinda Silva',
-    image: '/54.jpg',
+    image: '/21.jpg',
     excerpt:
       'How to pace a 7- to 12-day private island route so you experience ancient heritage, highland train rides, and southern beaches without ever feeling rushed.',
     content: [

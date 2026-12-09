@@ -12,7 +12,7 @@ export default function Experiences() {
         <img
           src="/17.jpg"
           alt="Sri Lankan Stilt Fishermen at Sunset"
-          className="absolute inset-0 h-full w-full object-cover opacity-80"
+          className="absolute inset-0 h-full w-full object-cover object-[center_35%] opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
 

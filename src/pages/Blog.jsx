@@ -48,7 +48,7 @@ export default function Blog() {
         <img
           src="/13.jpg"
           alt="Scenic Highland Train Journey Through Sri Lanka"
-          className="absolute inset-0 h-full w-full object-cover opacity-80"
+          className="absolute inset-0 h-full w-full object-cover object-[center_35%] opacity-80"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-dark-navy/55 via-dark-navy/40 to-dark-navy/75" />
 
@@ -188,7 +188,7 @@ export default function Blog() {
                       src={post.image}
                       alt={post.title}
                       loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      className={`h-full w-full object-cover ${post.imagePosition || 'object-center'} transition-transform duration-700 group-hover:scale-105`}
                     />
                     <span className="absolute top-4 left-4 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-deep-navy shadow-sm">
                       {post.category}
@@ -244,7 +244,7 @@ export default function Blog() {
               <img
                 src={activePost.image}
                 alt={activePost.title}
-                className="h-full w-full object-cover"
+                className={`h-full w-full object-cover ${activePost.imagePosition || 'object-center'}`}
               />
               <button
                 type="button"
